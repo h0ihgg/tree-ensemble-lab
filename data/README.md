@@ -1,0 +1,1 @@
+I. Yeh, Blood Transfusion Service Center (2008), UCI 176. https://doi.org/10.24432/C5GS39 · CC BY 4.0. Из корня проекта выполните `python src/download_data.py --variant V5`. Файл donors.csv содержит историю 748 доноров. Donated_Blood равен 1 при донации в марте 2007 года и 0 в остальных случаях.
